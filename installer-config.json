@@ -1,0 +1,108 @@
+{
+  "appId": "com.bictda.academy.lms",
+  "productName": "BICTDA Academy LMS",
+  "copyright": "Copyright © 2024 BICTDA Academy",
+  "description": "A comprehensive Learning Management System for Borno State, Nigeria",
+  "author": {
+    "name": "BICTDA Academy",
+    "email": "info@bictda.academy"
+  },
+  "directories": {
+    "buildResources": "public",
+    "output": "release"
+  },
+  "files": [
+    "dist/**/*",
+    "electron-main.cjs",
+    "package.json"
+  ],
+  "win": {
+    "target": [
+      {
+        "target": "nsis",
+        "arch": ["x64"]
+      },
+      {
+        "target": "portable",
+        "arch": ["x64"]
+      }
+    ],
+    "icon": "public/logo.png",
+    "requestedExecutionLevel": "asInvoker"
+  },
+  "nsis": {
+    "oneClick": false,
+    "perMachine": false,
+    "allowToChangeInstallationDirectory": true,
+    "createDesktopShortcut": true,
+    "createStartMenuShortcut": true,
+    "shortcutName": "BICTDA Academy LMS",
+    "installerIcon": "public/logo.png",
+    "uninstallerIcon": "public/logo.png",
+    "installerHeaderIcon": "public/logo.png",
+    "include": "installer/installer.nsh"
+  },
+  "mac": {
+    "target": [
+      {
+        "target": "dmg",
+        "arch": ["x64", "arm64"]
+      }
+    ],
+    "icon": "public/logo.png",
+    "category": "public.app-category.education",
+    "hardenedRuntime": true,
+    "gatekeeperAssess": false,
+    "entitlements": "installer/entitlements.mac.plist",
+    "entitlementsInherit": "installer/entitlements.mac.plist"
+  },
+  "linux": {
+    "target": [
+      {
+        "target": "AppImage",
+        "arch": ["x64"]
+      },
+      {
+        "target": "deb",
+        "arch": ["x64"]
+      }
+    ],
+    "icon": "public/logo.png",
+    "category": "Education",
+    "desktop": {
+      "Name": "BICTDA Academy LMS",
+      "Comment": "Learning Management System for Borno State",
+      "Type": "Application",
+      "Categories": "Education;"
+    }
+  },
+  "dmg": {
+    "title": "BICTDA Academy LMS",
+    "icon": "public/logo.png",
+    "background": "public/logo.png",
+    "window": {
+      "width": 540,
+      "height": 380
+    },
+    "contents": [
+      {
+        "x": 130,
+        "y": 220
+      },
+      {
+        "x": 410,
+        "y": 220,
+        "type": "link",
+        "path": "/Applications"
+      }
+    ]
+  },
+  "appImage": {
+    "artifactName": "BICTDA-Academy-LMS-${version}.${ext}"
+  },
+  "publish": {
+    "provider": "github",
+    "owner": "bictda-academy",
+    "repo": "lms-desktop"
+  }
+} 

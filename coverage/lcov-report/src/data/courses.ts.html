@@ -1,0 +1,715 @@
+
+<!doctype html>
+<html lang="en">
+
+<head>
+    <title>Code coverage report for src/data/courses.ts</title>
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="../../prettify.css" />
+    <link rel="stylesheet" href="../../base.css" />
+    <link rel="shortcut icon" type="image/x-icon" href="../../favicon.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <style type='text/css'>
+        .coverage-summary .sorter {
+            background-image: url(../../sort-arrow-sprite.png);
+        }
+    </style>
+</head>
+    
+<body>
+<div class='wrapper'>
+    <div class='pad1'>
+        <h1><a href="../../index.html">All files</a> / <a href="index.html">src/data</a> courses.ts</h1>
+        <div class='clearfix'>
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">0% </span>
+                <span class="quiet">Statements</span>
+                <span class='fraction'>0/4</span>
+            </div>
+        
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">100% </span>
+                <span class="quiet">Branches</span>
+                <span class='fraction'>0/0</span>
+            </div>
+        
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">0% </span>
+                <span class="quiet">Functions</span>
+                <span class='fraction'>0/1</span>
+            </div>
+        
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">0% </span>
+                <span class="quiet">Lines</span>
+                <span class='fraction'>0/2</span>
+            </div>
+        
+            
+        </div>
+        <p class="quiet">
+            Press <em>n</em> or <em>j</em> to go to the next uncovered block, <em>b</em>, <em>p</em> or <em>k</em> for the previous block.
+        </p>
+        <template id="filterTemplate">
+            <div class="quiet">
+                Filter:
+                <input type="search" id="fileSearch">
+            </div>
+        </template>
+    </div>
+    <div class='status-line low'></div>
+    <pre><table class="coverage">
+<tr><td class="line-count quiet"><a name='L1'></a><a href='#L1'>1</a>
+<a name='L2'></a><a href='#L2'>2</a>
+<a name='L3'></a><a href='#L3'>3</a>
+<a name='L4'></a><a href='#L4'>4</a>
+<a name='L5'></a><a href='#L5'>5</a>
+<a name='L6'></a><a href='#L6'>6</a>
+<a name='L7'></a><a href='#L7'>7</a>
+<a name='L8'></a><a href='#L8'>8</a>
+<a name='L9'></a><a href='#L9'>9</a>
+<a name='L10'></a><a href='#L10'>10</a>
+<a name='L11'></a><a href='#L11'>11</a>
+<a name='L12'></a><a href='#L12'>12</a>
+<a name='L13'></a><a href='#L13'>13</a>
+<a name='L14'></a><a href='#L14'>14</a>
+<a name='L15'></a><a href='#L15'>15</a>
+<a name='L16'></a><a href='#L16'>16</a>
+<a name='L17'></a><a href='#L17'>17</a>
+<a name='L18'></a><a href='#L18'>18</a>
+<a name='L19'></a><a href='#L19'>19</a>
+<a name='L20'></a><a href='#L20'>20</a>
+<a name='L21'></a><a href='#L21'>21</a>
+<a name='L22'></a><a href='#L22'>22</a>
+<a name='L23'></a><a href='#L23'>23</a>
+<a name='L24'></a><a href='#L24'>24</a>
+<a name='L25'></a><a href='#L25'>25</a>
+<a name='L26'></a><a href='#L26'>26</a>
+<a name='L27'></a><a href='#L27'>27</a>
+<a name='L28'></a><a href='#L28'>28</a>
+<a name='L29'></a><a href='#L29'>29</a>
+<a name='L30'></a><a href='#L30'>30</a>
+<a name='L31'></a><a href='#L31'>31</a>
+<a name='L32'></a><a href='#L32'>32</a>
+<a name='L33'></a><a href='#L33'>33</a>
+<a name='L34'></a><a href='#L34'>34</a>
+<a name='L35'></a><a href='#L35'>35</a>
+<a name='L36'></a><a href='#L36'>36</a>
+<a name='L37'></a><a href='#L37'>37</a>
+<a name='L38'></a><a href='#L38'>38</a>
+<a name='L39'></a><a href='#L39'>39</a>
+<a name='L40'></a><a href='#L40'>40</a>
+<a name='L41'></a><a href='#L41'>41</a>
+<a name='L42'></a><a href='#L42'>42</a>
+<a name='L43'></a><a href='#L43'>43</a>
+<a name='L44'></a><a href='#L44'>44</a>
+<a name='L45'></a><a href='#L45'>45</a>
+<a name='L46'></a><a href='#L46'>46</a>
+<a name='L47'></a><a href='#L47'>47</a>
+<a name='L48'></a><a href='#L48'>48</a>
+<a name='L49'></a><a href='#L49'>49</a>
+<a name='L50'></a><a href='#L50'>50</a>
+<a name='L51'></a><a href='#L51'>51</a>
+<a name='L52'></a><a href='#L52'>52</a>
+<a name='L53'></a><a href='#L53'>53</a>
+<a name='L54'></a><a href='#L54'>54</a>
+<a name='L55'></a><a href='#L55'>55</a>
+<a name='L56'></a><a href='#L56'>56</a>
+<a name='L57'></a><a href='#L57'>57</a>
+<a name='L58'></a><a href='#L58'>58</a>
+<a name='L59'></a><a href='#L59'>59</a>
+<a name='L60'></a><a href='#L60'>60</a>
+<a name='L61'></a><a href='#L61'>61</a>
+<a name='L62'></a><a href='#L62'>62</a>
+<a name='L63'></a><a href='#L63'>63</a>
+<a name='L64'></a><a href='#L64'>64</a>
+<a name='L65'></a><a href='#L65'>65</a>
+<a name='L66'></a><a href='#L66'>66</a>
+<a name='L67'></a><a href='#L67'>67</a>
+<a name='L68'></a><a href='#L68'>68</a>
+<a name='L69'></a><a href='#L69'>69</a>
+<a name='L70'></a><a href='#L70'>70</a>
+<a name='L71'></a><a href='#L71'>71</a>
+<a name='L72'></a><a href='#L72'>72</a>
+<a name='L73'></a><a href='#L73'>73</a>
+<a name='L74'></a><a href='#L74'>74</a>
+<a name='L75'></a><a href='#L75'>75</a>
+<a name='L76'></a><a href='#L76'>76</a>
+<a name='L77'></a><a href='#L77'>77</a>
+<a name='L78'></a><a href='#L78'>78</a>
+<a name='L79'></a><a href='#L79'>79</a>
+<a name='L80'></a><a href='#L80'>80</a>
+<a name='L81'></a><a href='#L81'>81</a>
+<a name='L82'></a><a href='#L82'>82</a>
+<a name='L83'></a><a href='#L83'>83</a>
+<a name='L84'></a><a href='#L84'>84</a>
+<a name='L85'></a><a href='#L85'>85</a>
+<a name='L86'></a><a href='#L86'>86</a>
+<a name='L87'></a><a href='#L87'>87</a>
+<a name='L88'></a><a href='#L88'>88</a>
+<a name='L89'></a><a href='#L89'>89</a>
+<a name='L90'></a><a href='#L90'>90</a>
+<a name='L91'></a><a href='#L91'>91</a>
+<a name='L92'></a><a href='#L92'>92</a>
+<a name='L93'></a><a href='#L93'>93</a>
+<a name='L94'></a><a href='#L94'>94</a>
+<a name='L95'></a><a href='#L95'>95</a>
+<a name='L96'></a><a href='#L96'>96</a>
+<a name='L97'></a><a href='#L97'>97</a>
+<a name='L98'></a><a href='#L98'>98</a>
+<a name='L99'></a><a href='#L99'>99</a>
+<a name='L100'></a><a href='#L100'>100</a>
+<a name='L101'></a><a href='#L101'>101</a>
+<a name='L102'></a><a href='#L102'>102</a>
+<a name='L103'></a><a href='#L103'>103</a>
+<a name='L104'></a><a href='#L104'>104</a>
+<a name='L105'></a><a href='#L105'>105</a>
+<a name='L106'></a><a href='#L106'>106</a>
+<a name='L107'></a><a href='#L107'>107</a>
+<a name='L108'></a><a href='#L108'>108</a>
+<a name='L109'></a><a href='#L109'>109</a>
+<a name='L110'></a><a href='#L110'>110</a>
+<a name='L111'></a><a href='#L111'>111</a>
+<a name='L112'></a><a href='#L112'>112</a>
+<a name='L113'></a><a href='#L113'>113</a>
+<a name='L114'></a><a href='#L114'>114</a>
+<a name='L115'></a><a href='#L115'>115</a>
+<a name='L116'></a><a href='#L116'>116</a>
+<a name='L117'></a><a href='#L117'>117</a>
+<a name='L118'></a><a href='#L118'>118</a>
+<a name='L119'></a><a href='#L119'>119</a>
+<a name='L120'></a><a href='#L120'>120</a>
+<a name='L121'></a><a href='#L121'>121</a>
+<a name='L122'></a><a href='#L122'>122</a>
+<a name='L123'></a><a href='#L123'>123</a>
+<a name='L124'></a><a href='#L124'>124</a>
+<a name='L125'></a><a href='#L125'>125</a>
+<a name='L126'></a><a href='#L126'>126</a>
+<a name='L127'></a><a href='#L127'>127</a>
+<a name='L128'></a><a href='#L128'>128</a>
+<a name='L129'></a><a href='#L129'>129</a>
+<a name='L130'></a><a href='#L130'>130</a>
+<a name='L131'></a><a href='#L131'>131</a>
+<a name='L132'></a><a href='#L132'>132</a>
+<a name='L133'></a><a href='#L133'>133</a>
+<a name='L134'></a><a href='#L134'>134</a>
+<a name='L135'></a><a href='#L135'>135</a>
+<a name='L136'></a><a href='#L136'>136</a>
+<a name='L137'></a><a href='#L137'>137</a>
+<a name='L138'></a><a href='#L138'>138</a>
+<a name='L139'></a><a href='#L139'>139</a>
+<a name='L140'></a><a href='#L140'>140</a>
+<a name='L141'></a><a href='#L141'>141</a>
+<a name='L142'></a><a href='#L142'>142</a>
+<a name='L143'></a><a href='#L143'>143</a>
+<a name='L144'></a><a href='#L144'>144</a>
+<a name='L145'></a><a href='#L145'>145</a>
+<a name='L146'></a><a href='#L146'>146</a>
+<a name='L147'></a><a href='#L147'>147</a>
+<a name='L148'></a><a href='#L148'>148</a>
+<a name='L149'></a><a href='#L149'>149</a>
+<a name='L150'></a><a href='#L150'>150</a>
+<a name='L151'></a><a href='#L151'>151</a>
+<a name='L152'></a><a href='#L152'>152</a>
+<a name='L153'></a><a href='#L153'>153</a>
+<a name='L154'></a><a href='#L154'>154</a>
+<a name='L155'></a><a href='#L155'>155</a>
+<a name='L156'></a><a href='#L156'>156</a>
+<a name='L157'></a><a href='#L157'>157</a>
+<a name='L158'></a><a href='#L158'>158</a>
+<a name='L159'></a><a href='#L159'>159</a>
+<a name='L160'></a><a href='#L160'>160</a>
+<a name='L161'></a><a href='#L161'>161</a>
+<a name='L162'></a><a href='#L162'>162</a>
+<a name='L163'></a><a href='#L163'>163</a>
+<a name='L164'></a><a href='#L164'>164</a>
+<a name='L165'></a><a href='#L165'>165</a>
+<a name='L166'></a><a href='#L166'>166</a>
+<a name='L167'></a><a href='#L167'>167</a>
+<a name='L168'></a><a href='#L168'>168</a>
+<a name='L169'></a><a href='#L169'>169</a>
+<a name='L170'></a><a href='#L170'>170</a>
+<a name='L171'></a><a href='#L171'>171</a>
+<a name='L172'></a><a href='#L172'>172</a>
+<a name='L173'></a><a href='#L173'>173</a>
+<a name='L174'></a><a href='#L174'>174</a>
+<a name='L175'></a><a href='#L175'>175</a>
+<a name='L176'></a><a href='#L176'>176</a>
+<a name='L177'></a><a href='#L177'>177</a>
+<a name='L178'></a><a href='#L178'>178</a>
+<a name='L179'></a><a href='#L179'>179</a>
+<a name='L180'></a><a href='#L180'>180</a>
+<a name='L181'></a><a href='#L181'>181</a>
+<a name='L182'></a><a href='#L182'>182</a>
+<a name='L183'></a><a href='#L183'>183</a>
+<a name='L184'></a><a href='#L184'>184</a>
+<a name='L185'></a><a href='#L185'>185</a>
+<a name='L186'></a><a href='#L186'>186</a>
+<a name='L187'></a><a href='#L187'>187</a>
+<a name='L188'></a><a href='#L188'>188</a>
+<a name='L189'></a><a href='#L189'>189</a>
+<a name='L190'></a><a href='#L190'>190</a>
+<a name='L191'></a><a href='#L191'>191</a>
+<a name='L192'></a><a href='#L192'>192</a>
+<a name='L193'></a><a href='#L193'>193</a>
+<a name='L194'></a><a href='#L194'>194</a>
+<a name='L195'></a><a href='#L195'>195</a>
+<a name='L196'></a><a href='#L196'>196</a>
+<a name='L197'></a><a href='#L197'>197</a>
+<a name='L198'></a><a href='#L198'>198</a>
+<a name='L199'></a><a href='#L199'>199</a>
+<a name='L200'></a><a href='#L200'>200</a>
+<a name='L201'></a><a href='#L201'>201</a>
+<a name='L202'></a><a href='#L202'>202</a>
+<a name='L203'></a><a href='#L203'>203</a>
+<a name='L204'></a><a href='#L204'>204</a>
+<a name='L205'></a><a href='#L205'>205</a>
+<a name='L206'></a><a href='#L206'>206</a>
+<a name='L207'></a><a href='#L207'>207</a>
+<a name='L208'></a><a href='#L208'>208</a>
+<a name='L209'></a><a href='#L209'>209</a>
+<a name='L210'></a><a href='#L210'>210</a>
+<a name='L211'></a><a href='#L211'>211</a></td><td class="line-coverage quiet"><span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span></td><td class="text"><pre class="prettyprint lang-js"><span class="cstat-no" title="statement not covered" >import { BookOpen, Calculator, Microscope, Heart, Globe, Wrench } from 'lucide-react';</span>
+&nbsp;
+export interface Module {
+  id: string;
+  title: string;
+  contentPath: string;
+  assessmentPath: string;
+}
+&nbsp;
+export interface Course {
+  id: string;
+  title: string;
+  icon: React.ElementType;
+  color: string;
+  lessons: number;
+  culturalContent: string;
+  modules: Module[];
+}
+&nbsp;
+export const <span class="cstat-no" title="statement not covered" >getCourses = <span class="cstat-no" title="statement not covered" ><span class="fstat-no" title="function not covered" >(</span>t</span>: any): Course[] =&gt; <span class="cstat-no" title="statement not covered" >[</span></span>
+  {
+    id: 'english',
+    title: t.english,
+    icon: BookOpen,
+    color: 'bg-blue-500',
+    lessons: 26,
+    culturalContent: 'Available in Hausa &amp; Kanuri',
+    modules: [
+      { id: 'vocabulary-basics', title: 'Vocabulary Basics', contentPath: '/english/vocabulary', assessmentPath: '/english/vocabulary/assessment' },
+      { id: 'grammar', title: 'Grammar', contentPath: '/english/grammar', assessmentPath: '/english/grammar/assessment' },
+      { id: 'reading', title: 'Reading', contentPath: '/english/reading', assessmentPath: '/english/reading/assessment' },
+      { id: 'writing', title: 'Writing', contentPath: '/english/writing', assessmentPath: '/english/writing/assessment' },
+      { id: 'conversation', title: 'Conversation', contentPath: '/english/conversation', assessmentPath: '/english/conversation/assessment' },
+      { id: 'comprehension', title: 'Comprehension', contentPath: '/english/comprehension', assessmentPath: '/english/comprehension/assessment' },
+      { id: 'advanced-grammar', title: 'Advanced Grammar', contentPath: '/english/advanced-grammar', assessmentPath: '/english/advanced-grammar/assessment' },
+      { id: 'creative-writing', title: 'Creative Writing', contentPath: '/english/creative-writing', assessmentPath: '/english/creative-writing/assessment' },
+      { id: 'listening-speaking', title: 'Listening &amp; Speaking', contentPath: '/english/listening-speaking', assessmentPath: '/english/listening-speaking/assessment' },
+      { id: 'punctuation-spelling', title: 'Punctuation &amp; Spelling', contentPath: '/english/punctuation-spelling', assessmentPath: '/english/punctuation-spelling/assessment' },
+      { id: 'synonyms-antonyms', title: 'Synonyms &amp; Antonyms', contentPath: '/english/synonyms-antonyms', assessmentPath: '/english/synonyms-antonyms/assessment' },
+      { id: 'idioms-proverbs', title: 'Idioms &amp; Proverbs', contentPath: '/english/idioms-proverbs', assessmentPath: '/english/idioms-proverbs/assessment' },
+      { id: 'poetry', title: 'Poetry', contentPath: '/english/poetry', assessmentPath: '/english/poetry/assessment' },
+      { id: 'story-sequencing', title: 'Story Sequencing', contentPath: '/english/story-sequencing', assessmentPath: '/english/story-sequencing/assessment' },
+      { id: 'dialogue-practice', title: 'Dialogue Practice', contentPath: '/english/dialogue-practice', assessmentPath: '/english/dialogue-practice/assessment' },
+      { id: 'reading-inference', title: 'Reading for Inference', contentPath: '/english/reading-inference', assessmentPath: '/english/reading-inference/assessment' },
+      { id: 'summarizing', title: 'Summarizing', contentPath: '/english/summarizing', assessmentPath: '/english/summarizing/assessment' },
+      { id: 'persuasive-writing', title: 'Persuasive Writing', contentPath: '/english/persuasive-writing', assessmentPath: '/english/persuasive-writing/assessment' },
+      { id: 'descriptive-writing', title: 'Descriptive Writing', contentPath: '/english/descriptive-writing', assessmentPath: '/english/descriptive-writing/assessment' },
+      { id: 'debate-skills', title: 'Debate Skills', contentPath: '/english/debate-skills', assessmentPath: '/english/debate-skills/assessment' },
+      { id: 'advanced-reading', title: 'Advanced Reading', contentPath: '/english/advanced-reading', assessmentPath: '/english/advanced-reading/assessment' },
+      { id: 'creative-writing-2', title: 'Creative Writing II', contentPath: '/english/creative-writing-2', assessmentPath: '/english/creative-writing-2/assessment' },
+      { id: 'local-culture', title: 'Local Culture &amp; Stories', contentPath: '/english/local-culture', assessmentPath: '/english/local-culture/assessment' },
+      { id: 'debate-skills-2', title: 'Debate Skills II', contentPath: '/english/debate-skills-2', assessmentPath: '/english/debate-skills-2/assessment' },
+      { id: 'creative-writing-3', title: 'Creative Writing III', contentPath: '/english/creative-writing-3', assessmentPath: '/english/creative-writing-3/assessment' },
+      { id: 'local-culture-2', title: 'Local Stories &amp; Proverbs II', contentPath: '/english/local-culture-2', assessmentPath: '/english/local-culture-2/assessment' },
+    ],
+  },
+  {
+    id: 'math',
+    title: t.math,
+    icon: Calculator,
+    color: 'bg-green-500',
+    lessons: 25,
+    culturalContent: 'Available in Hausa &amp; Kanuri',
+    modules: [
+      { id: 'numbersandplacevalue', title: 'Numbers and Place Value', contentPath: '/math/numbers-place-value', assessmentPath: '/math/numbers-place-value/assessment' },
+      { id: 'operations', title: 'Operations', contentPath: '/math/operations', assessmentPath: '/math/operations/assessment' },
+      { id: 'fractionsanddecimals', title: 'Fractions and Decimals', contentPath: '/math/fractions-decimals', assessmentPath: '/math/fractions-decimals/assessment' },
+      { id: 'geometry', title: 'Geometry', contentPath: '/math/geometry', assessmentPath: '/math/geometry/assessment' },
+      { id: 'measurement', title: 'Measurement', contentPath: '/math/measurement', assessmentPath: '/math/measurement/assessment' },
+      { id: 'dataandgraphs', title: 'Data and Graphs', contentPath: '/math/data-graphs', assessmentPath: '/math/data-graphs/assessment' },
+      { id: 'problemsolving', title: 'Problem Solving', contentPath: '/math/problem-solving', assessmentPath: '/math/problem-solving/assessment' },
+      { id: 'advancedoperations', title: 'Advanced Operations', contentPath: '/math/advanced-operations', assessmentPath: '/math/advanced-operations/assessment' },
+      { id: 'fractionsdecimalsadvanced', title: 'Fractions &amp; Decimals (Advanced)', contentPath: '/math/fractions-decimals-advanced', assessmentPath: '/math/fractions-decimals-advanced/assessment' },
+      { id: 'geometryadvanced', title: 'Geometry (Advanced)', contentPath: '/math/geometry-advanced', assessmentPath: '/math/geometry-advanced/assessment' },
+      { id: 'measurementadvanced', title: 'Measurement (Advanced)', contentPath: '/math/measurement-advanced', assessmentPath: '/math/measurement-advanced/assessment' },
+      { id: 'percentagesratios', title: 'Percentages and Ratios', contentPath: '/math/percentages-ratios', assessmentPath: '/math/percentages-ratios/assessment' },
+      { id: 'algebrabasics', title: 'Algebra Basics', contentPath: '/math/algebra-basics', assessmentPath: '/math/algebra-basics/assessment' },
+      { id: 'datahandlingadvanced', title: 'Data Handling (Advanced)', contentPath: '/math/data-handling-advanced', assessmentPath: '/math/data-handling-advanced/assessment' },
+      { id: 'financialliteracy', title: 'Financial Literacy', contentPath: '/math/financial-literacy', assessmentPath: '/math/financial-literacy/assessment' },
+      { id: 'advancedwordproblems', title: 'Advanced Word Problems', contentPath: '/math/advanced-word-problems', assessmentPath: '/math/advanced-word-problems/assessment' },
+      { id: 'patternssequencesadvanced', title: 'Patterns &amp; Sequences (Advanced)', contentPath: '/math/patterns-sequences-advanced', assessmentPath: '/math/patterns-sequences-advanced/assessment' },
+      { id: 'geometrymoretopics', title: 'Geometry (More Topics)', contentPath: '/math/geometry-more-topics', assessmentPath: '/math/geometry-more-topics/assessment' },
+      { id: 'measurementmoreadvanced', title: 'Measurement (Advanced)', contentPath: '/math/measurement-more-advanced', assessmentPath: '/math/measurement-more-advanced/assessment' },
+      { id: 'datahandlingmore', title: 'Data Handling (More)', contentPath: '/math/data-handling-more', assessmentPath: '/math/data-handling-more/assessment' },
+      { id: 'financialliteracyadvanced', title: 'Financial Literacy (Advanced)', contentPath: '/math/financial-literacy-advanced', assessmentPath: '/math/financial-literacy-advanced/assessment' },
+      { id: 'algebramore', title: 'Algebra (More)', contentPath: '/math/algebra-more', assessmentPath: '/math/algebra-more/assessment' },
+      { id: 'everydaymaths', title: 'Everyday Maths', contentPath: '/math/everyday-maths', assessmentPath: '/math/everyday-maths/assessment' },
+      { id: 'mathinmaidugurimarkets', title: 'Math in Maiduguri Markets', contentPath: '/math/math-in-maiduguri-markets', assessmentPath: '/math/math-in-maiduguri-markets/assessment' },
+      { id: 'mathinbornohistory', title: 'Math in Borno History', contentPath: '/math/math-in-borno-history', assessmentPath: '/math/math-in-borno-history/assessment' },
+      { id: 'mathgamesandpuzzles', title: 'Math Games and Puzzles', contentPath: '/math/math-games-puzzles', assessmentPath: '/math/math-games-puzzles/assessment' },
+      { id: 'localmathstories', title: 'Local Math Stories', contentPath: '/math/local-math-stories', assessmentPath: '/math/local-math-stories/assessment' },
+      { id: 'advancedproblemsolving', title: 'Advanced Problem Solving', contentPath: '/math/advanced-problem-solving', assessmentPath: '/math/advanced-problem-solving/assessment' },
+    ],
+  },
+  {
+    id: 'science',
+    title: t.science,
+    icon: Microscope,
+    color: 'bg-purple-500',
+    lessons: 22,
+    culturalContent: 'Available in Hausa &amp; Kanuri',
+    modules: [
+        { id: 'living-things-environment', title: 'Living Things and Their Environment', contentPath: '/science/living-things-environment', assessmentPath: '/science/living-things-environment/assessment' },
+        { id: 'human-body', title: 'The Human Body', contentPath: '/science/human-body', assessmentPath: '/science/human-body/assessment' },
+        { id: 'materials-properties', title: 'Materials and Their Properties', contentPath: '/science/materials-properties', assessmentPath: '/science/materials-properties/assessment' },
+        { id: 'energy-forms', title: 'Energy and Its Forms', contentPath: '/science/energy-forms', assessmentPath: '/science/energy-forms/assessment' },
+        { id: 'technology-uses', title: 'Technology and Its Uses', contentPath: '/science/technology-uses', assessmentPath: '/science/technology-uses/assessment' },
+        { id: 'health-safety', title: 'Health and Safety', contentPath: '/science/health-safety', assessmentPath: '/science/health-safety/assessment' },
+        { id: 'local-plants-animals', title: 'Local Plants &amp; Animals', contentPath: '/science/local-plants-animals', assessmentPath: '/science/local-plants-animals/assessment' },
+        { id: 'maiduguri-weather-climate', title: 'Maiduguri Weather &amp; Climate', contentPath: '/science/maiduguri-weather-climate', assessmentPath: '/science/maiduguri-weather-climate/assessment' },
+        { id: 'science-market', title: 'Science in the Market', contentPath: '/science/science-market', assessmentPath: '/science/science-market/assessment' },
+        { id: 'local-inventions-technology', title: 'Local Inventions &amp; Technology', contentPath: '/science/local-inventions-technology', assessmentPath: '/science/local-inventions-technology/assessment' },
+        { id: 'science-stories', title: 'Science Stories', contentPath: '/science/science-stories', assessmentPath: '/science/science-stories/assessment' },
+        { id: 'local-health-diseases', title: 'Local Health &amp; Diseases', contentPath: '/science/local-health-diseases', assessmentPath: '/science/local-health-diseases/assessment' },
+        { id: 'science-daily-life', title: 'Science in Daily Life', contentPath: '/science/science-daily-life', assessmentPath: '/science/science-daily-life/assessment' },
+        { id: 'local-science-heroes', title: 'Local Science Heroes', contentPath: '/science/local-science-heroes', assessmentPath: '/science/local-science-heroes/assessment' },
+        { id: 'environmental-protection', title: 'Environmental Protection', contentPath: '/science/environmental-protection', assessmentPath: '/science/environmental-protection/assessment' },
+        { id: 'water-sanitation', title: 'Water and Sanitation', contentPath: '/science/water-sanitation', assessmentPath: '/science/water-sanitation/assessment' },
+        { id: 'energy-home', title: 'Energy in the Home', contentPath: '/science/energy-home', assessmentPath: '/science/energy-home/assessment' },
+        { id: 'simple-science-experiments', title: 'Simple Science Experiments', contentPath: '/science/simple-science-experiments', assessmentPath: '/science/simple-science-experiments/assessment' },
+        { id: 'weather-climate', title: 'Weather and Climate', contentPath: '/science/weather-climate', assessmentPath: '/science/weather-climate/assessment' },
+        { id: 'food-nutrition', title: 'Food and Nutrition', contentPath: '/science/food-nutrition', assessmentPath: '/science/food-nutrition/assessment' },
+        { id: 'fun-science-facts', title: 'Fun Science Facts', contentPath: '/science/fun-science-facts', assessmentPath: '/science/fun-science-facts/assessment' },
+    ],
+  },
+    {
+    id: 'social',
+    title: t.social,
+    icon: Globe,
+    color: 'bg-yellow-500',
+    lessons: 25,
+    culturalContent: 'Available in Hausa &amp; Kanuri',
+    modules: [
+        { id: 'our-community', title: 'Our Community', contentPath: '/social/our-community', assessmentPath: '/social/our-community/assessment' },
+        { id: 'our-country-nigeria', title: 'Our Country – Nigeria', contentPath: '/social/our-country-nigeria', assessmentPath: '/social/our-country-nigeria/assessment' },
+        { id: 'citizenship-national-identity', title: 'Citizenship and National Identity', contentPath: '/social/citizenship-national-identity', assessmentPath: '/social/citizenship-national-identity/assessment' },
+        { id: 'nigeria-cultural-diversity', title: 'Nigeria\'s Cultural Diversity', contentPath: '/social/nigeria-cultural-diversity', assessmentPath: '/social/nigeria-cultural-diversity/assessment' },
+        { id: 'community-challenges-solutions', title: 'Community Challenges and Solutions', contentPath: '/social/community-challenges-solutions', assessmentPath: '/social/community-challenges-solutions/assessment' },
+        { id: 'global-connections', title: 'Global Connections', contentPath: '/social/global-connections', assessmentPath: '/social/global-connections/assessment' },
+        { id: 'patriotism-national-unity', title: 'Patriotism and National Unity', contentPath: '/social/patriotism-national-unity', assessmentPath: '/social/patriotism-national-unity/assessment' },
+        { id: 'respect-for-others', title: 'Respect for Others', contentPath: '/social/respect-for-others', assessmentPath: '/social/respect-for-others/assessment' },
+        { id: 'integrity-responsibility', title: 'Integrity and Responsibility', contentPath: '/social/integrity-responsibility', assessmentPath: '/social/integrity-responsibility/assessment' },
+        { id: 'environmental-responsibility', title: 'Environmental Responsibility', contentPath: '/social/environmental-responsibility', assessmentPath: '/social/environmental-responsibility/assessment' },
+        { id: 'maiduguri-history', title: 'Maiduguri History', contentPath: '/social/maiduguri-history', assessmentPath: '/social/maiduguri-history/assessment' },
+        { id: 'local-heroes-leaders', title: 'Local Heroes &amp; Leaders', contentPath: '/social/local-heroes-leaders', assessmentPath: '/social/local-heroes-leaders/assessment' },
+        { id: 'borno-festivals-culture', title: 'Borno Festivals &amp; Culture', contentPath: '/social/borno-festivals-culture', assessmentPath: '/social/borno-festivals-culture/assessment' },
+        { id: 'local-government-peace', title: 'Local Government &amp; Peace', contentPath: '/social/local-government-peace', assessmentPath: '/social/local-government-peace/assessment' },
+        { id: 'local-stories-proverbs', title: 'Local Stories &amp; Proverbs', contentPath: '/social/local-stories-proverbs', assessmentPath: '/social/local-stories-proverbs/assessment' },
+        { id: 'local-government-participation', title: 'Local Government &amp; Participation', contentPath: '/social/local-government-participation', assessmentPath: '/social/local-government-participation/assessment' },
+        { id: 'rights-responsibilities', title: 'Rights and Responsibilities', contentPath: '/social/rights-responsibilities', assessmentPath: '/social/rights-responsibilities/assessment' },
+        { id: 'local-economy-trade', title: 'Local Economy &amp; Trade', contentPath: '/social/local-economy-trade', assessmentPath: '/social/local-economy-trade/assessment' },
+        { id: 'social-values', title: 'Social Values', contentPath: '/social/social-values', assessmentPath: '/social/social-values/assessment' },
+        { id: 'family-kinship', title: 'Family and Kinship', contentPath: '/social/family-kinship', assessmentPath: '/social/family-kinship/assessment' },
+        { id: 'local-geography', title: 'Local Geography', contentPath: '/social/local-geography', assessmentPath: '/social/local-geography/assessment' },
+        { id: 'migration-settlement', title: 'Migration and Settlement', contentPath: '/social/migration-settlement', assessmentPath: '/social/migration-settlement/assessment' },
+        { id: 'social-problems-solutions', title: 'Social Problems &amp; Solutions', contentPath: '/social/social-problems-solutions', assessmentPath: '/social/social-problems-solutions/assessment' },
+        { id: 'local-crafts-occupations', title: 'Local Crafts &amp; Occupations', contentPath: '/social/local-crafts-occupations', assessmentPath: '/social/local-crafts-occupations/assessment' },
+        { id: 'fun-social-studies-facts', title: 'Fun Social Studies Facts', contentPath: '/social/fun-social-studies-facts', assessmentPath: '/social/fun-social-studies-facts/assessment' },
+    ],
+  },
+  {
+    id: 'vocational',
+    title: t.vocational,
+    icon: Wrench,
+    color: 'bg-orange-500',
+    lessons: 15,
+    culturalContent: 'Available in Hausa &amp; Kanuri',
+    modules: [
+        { id: 'introduction-vocational-skills', title: 'Introduction to Vocational Skills', contentPath: '/vocational/introduction-vocational-skills', assessmentPath: '/vocational/introduction-vocational-skills/assessment' },
+        { id: 'basic-sewing-skills', title: 'Basic Sewing Skills', contentPath: '/vocational/basic-sewing-skills', assessmentPath: '/vocational/basic-sewing-skills/assessment' },
+        { id: 'basic-cooking-skills', title: 'Basic Cooking Skills', contentPath: '/vocational/basic-cooking-skills', assessmentPath: '/vocational/basic-cooking-skills/assessment' },
+        { id: 'basic-gardening-skills', title: 'Basic Gardening Skills', contentPath: '/vocational/basic-gardening-skills', assessmentPath: '/vocational/basic-gardening-skills/assessment' },
+        { id: 'basic-carpentry-skills', title: 'Basic Carpentry Skills', contentPath: '/vocational/basic-carpentry-skills', assessmentPath: '/vocational/basic-carpentry-skills/assessment' },
+        { id: 'local-crafts', title: 'Local Crafts', contentPath: '/vocational/local-crafts', assessmentPath: '/vocational/local-crafts/assessment' },
+        { id: 'maiduguri-cooking', title: 'Maiduguri Cooking', contentPath: '/vocational/maiduguri-cooking', assessmentPath: '/vocational/maiduguri-cooking/assessment' },
+        { id: 'local-farming', title: 'Local Farming', contentPath: '/vocational/local-farming', assessmentPath: '/vocational/local-farming/assessment' },
+        { id: 'local-trades-services', title: 'Local Trades &amp; Services', contentPath: '/vocational/local-trades-services', assessmentPath: '/vocational/local-trades-services/assessment' },
+        { id: 'entrepreneurship-business', title: 'Entrepreneurship &amp; Business', contentPath: '/vocational/entrepreneurship-business', assessmentPath: '/vocational/entrepreneurship-business/assessment' },
+        { id: 'home-management', title: 'Home Management', contentPath: '/vocational/home-management', assessmentPath: '/vocational/home-management/assessment' },
+        { id: 'technology-work', title: 'Technology in Work', contentPath: '/vocational/technology-work', assessmentPath: '/vocational/technology-work/assessment' },
+        { id: 'teamwork-communication', title: 'Teamwork &amp; Communication', contentPath: '/vocational/teamwork-communication', assessmentPath: '/vocational/teamwork-communication/assessment' },
+        { id: 'local-business-stories', title: 'Local Business Stories', contentPath: '/vocational/local-business-stories', assessmentPath: '/vocational/local-business-stories/assessment' },
+        { id: 'fun-vocational-facts', title: 'Fun Vocational Facts', contentPath: '/vocational/fun-vocational-facts', assessmentPath: '/vocational/fun-vocational-facts/assessment' },
+    ],
+  },
+  {
+    id: 'digital',
+    title: t.digital,
+    icon: Wrench,
+    color: 'bg-cyan-500',
+    lessons: 15,
+    culturalContent: 'Available in Hausa &amp; Kanuri',
+    modules: [
+        { id: 'introduction-digital-literacy', title: 'Introduction to Digital Literacy', contentPath: '/digital/introduction-digital-literacy', assessmentPath: '/digital/introduction-digital-literacy/assessment' },
+        { id: 'using-digital-devices', title: 'Using Digital Devices', contentPath: '/digital/using-digital-devices', assessmentPath: '/digital/using-digital-devices/assessment' },
+        { id: 'searching-researching-online', title: 'Searching and Researching Online', contentPath: '/digital/searching-researching-online', assessmentPath: '/digital/searching-researching-online/assessment' },
+        { id: 'creating-digital-content', title: 'Creating Digital Content', contentPath: '/digital/creating-digital-content', assessmentPath: '/digital/creating-digital-content/assessment' },
+        { id: 'online-communication-collaboration', title: 'Online Communication and Collaboration', contentPath: '/digital/online-communication-collaboration', assessmentPath: '/digital/online-communication-collaboration/assessment' },
+        { id: 'local-tech-stories', title: 'Local Tech Stories', contentPath: '/digital/local-tech-stories', assessmentPath: '/digital/local-tech-stories/assessment' },
+        { id: 'digital-skills-maiduguri', title: 'Digital Skills for Maiduguri', contentPath: '/digital/digital-skills-maiduguri', assessmentPath: '/digital/digital-skills-maiduguri/assessment' },
+        { id: 'internet-safety-nigeria', title: 'Internet Safety in Nigeria', contentPath: '/digital/internet-safety-nigeria', assessmentPath: '/digital/internet-safety-nigeria/assessment' },
+        { id: 'digital-creativity', title: 'Digital Creativity', contentPath: '/digital/digital-creativity', assessmentPath: '/digital/digital-creativity/assessment' },
+        { id: 'social-media-maiduguri', title: 'Social Media in Maiduguri', contentPath: '/digital/social-media-maiduguri', assessmentPath: '/digital/social-media-maiduguri/assessment' },
+        { id: 'digital-citizenship', title: 'Digital Citizenship', contentPath: '/digital/digital-citizenship', assessmentPath: '/digital/digital-citizenship/assessment' },
+        { id: 'coding-basics', title: 'Coding Basics', contentPath: '/digital/coding-basics', assessmentPath: '/digital/coding-basics/assessment' },
+        { id: 'troubleshooting-problem-solving', title: 'Troubleshooting &amp; Problem Solving', contentPath: '/digital/troubleshooting-problem-solving', assessmentPath: '/digital/troubleshooting-problem-solving/assessment' },
+        { id: 'local-tech-jobs-opportunities', title: 'Local Tech Jobs &amp; Opportunities', contentPath: '/digital/local-tech-jobs-opportunities', assessmentPath: '/digital/local-tech-jobs-opportunities/assessment' },
+        { id: 'digital-fun-facts', title: 'Digital Fun Facts', contentPath: '/digital/digital-fun-facts', assessmentPath: '/digital/digital-fun-facts/assessment' },
+    ],
+  },
+];</pre></td></tr></table></pre>
+
+                <div class='push'></div><!-- for sticky footer -->
+            </div><!-- /wrapper -->
+            <div class='footer quiet pad2 space-top1 center small'>
+                Code coverage generated by
+                <a href="https://istanbul.js.org/" target="_blank" rel="noopener noreferrer">istanbul</a>
+                at 2025-08-10T15:52:37.534Z
+            </div>
+        <script src="../../prettify.js"></script>
+        <script>
+            window.onload = function () {
+                prettyPrint();
+            };
+        </script>
+        <script src="../../sorter.js"></script>
+        <script src="../../block-navigation.js"></script>
+    </body>
+</html>
+    
