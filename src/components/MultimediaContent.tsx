@@ -233,7 +233,13 @@ const MultimediaContent: React.FC = () => {
   const [cartoonSeries, setCartoonSeries] = useState<'tomjerry' | 'akili' | null>(null);
   const [playingVideo, setPlayingVideo] = useState<string | null>(null);
   const [showEpisodesModal, setShowEpisodesModal] = useState(false);
-  const [modalEpisodes, setModalEpisodes] = useState<any[]>([]);
+  const [modalEpisodes, setModalEpisodes] = useState<Array<{
+    id: string;
+    title: string;
+    file: string;
+    thumbnail: string;
+    cartoonIndex: number;
+  }>>([]);
   const [modalTitle, setModalTitle] = useState('');
 
   const translations = {
@@ -373,7 +379,13 @@ const MultimediaContent: React.FC = () => {
     }
   };
 
-  const openEpisodesModal = (episodes: any[], title: string) => {
+  const openEpisodesModal = (episodes: Array<{
+    id: string;
+    title: string;
+    file: string;
+    thumbnail: string;
+    cartoonIndex: number;
+  }>, title: string) => {
     setModalEpisodes(episodes);
     setModalTitle(title);
     setShowEpisodesModal(true);

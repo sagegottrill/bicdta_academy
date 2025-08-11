@@ -18,12 +18,22 @@ const wordMatchPairs = [
   { word: 'Drum', img: '🥁', desc: 'A musical instrument.' },
 ];
 function shuffle(array) {
-  let arr = array.slice();
+  const arr = array.slice();
   for (let i = arr.length - 1; i > 0; i--) {
     const j = Math.floor(Math.random() * (i + 1));
     [arr[i], arr[j]] = [arr[j], arr[i]];
   }
   return arr;
+}
+
+function calculateAnswer(num1: number, operator: string, num2: number): number {
+  switch (operator) {
+    case '+': return num1 + num2;
+    case '-': return num1 - num2;
+    case '*': return num1 * num2;
+    case '/': return num1 / num2;
+    default: return 0;
+  }
 }
 const WordMatch = ({ onBack }) => {
   const [left, setLeft] = useState(() => shuffle(wordMatchPairs));
@@ -124,8 +134,7 @@ const MathQuickfire = ({ onBack }) => {
       return;
     }
 
-    const currentProblem = `${num1} ${operator} ${num2}`;
-    const correctAnswer = eval(currentProblem);
+    const correctAnswer = calculateAnswer(num1, operator, num2);
 
     if (userAnswer === String(correctAnswer)) {
       setScore(prev => prev + 1);
@@ -2555,6 +2564,12 @@ const Games: React.FC = () => {
       typingSpeedRacer: 'Rubutun Sauri',
       wordFall: 'Faɗuwar Kalmomi',
       keyboardSprint: 'Gudu na Keyboard',
+      typingRhythm: 'Rubutun Rhythm',
+      typingNinja: 'Rubutun Ninja',
+      typingMarathon: 'Rubutun Marathon',
+      typingBlitz: 'Rubutun Blitz',
+      typingPuzzle: 'Rubutun Puzzle',
+      typingMaster: 'Rubutun Master',
       randomGame: 'Wasan Bazuwar',
       selectGame: 'Zaɓi Wasa',
       educational: 'Ilimi',
@@ -2584,6 +2599,12 @@ const Games: React.FC = () => {
       typingSpeedRacer: 'Rubutun Sauri',
       wordFall: 'Faɗuwar Kalmomi',
       keyboardSprint: 'Gudu na Keyboard',
+      typingRhythm: 'Rubutun Rhythm',
+      typingNinja: 'Rubutun Ninja',
+      typingMarathon: 'Rubutun Marathon',
+      typingBlitz: 'Rubutun Blitz',
+      typingPuzzle: 'Rubutun Puzzle',
+      typingMaster: 'Rubutun Master',
       randomGame: 'Wasan Bazuwar',
       selectGame: 'Zaɓi Wasa',
       educational: 'Ilimi',
